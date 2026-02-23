@@ -1,0 +1,41 @@
+,employee_id,age,department,job_role,monthly_income,years_at_company,job_satisfaction,attrition
+0,EMP0001,40,Research & Development,Sales Executive,16062.19,2,1,Yes
+1,EMP0002,30,Sales,Healthcare Representative,4742.88,8,4,Yes
+2,EMP0003,54,Research & Development,Manager,14590.37,23,2,Yes
+3,EMP0004,28,Human Resources,Sales Executive,12416.33,19,4,No
+4,EMP0005,30,Sales,Healthcare Representative,14431.06,40,2,Yes
+5,EMP0006,37,Marketing,Sales Executive,16332.09,36,1,No
+6,EMP0007,52,Finance,Laboratory Technician,3241.22,21,1,No
+7,EMP0008,49,Sales,Manager,19294.18,40,4,Yes
+8,EMP0009,45,Research & Development,Healthcare Representative,19378.53,17,4,No
+9,EMP0010,45,Marketing,Laboratory Technician,7801.48,15,1,No
+10,EMP0011,46,Research & Development,Manager,12257.29,24,3,Yes
+11,EMP0012,49,Human Resources,Research Scientist,10775.9,22,3,No
+12,EMP0013,35,Marketing,Laboratory Technician,12004.24,33,2,Yes
+13,EMP0014,33,Finance,Manager,11993.17,15,4,No
+14,EMP0015,46,Sales,Sales Executive,7296.24,25,2,No
+15,EMP0016,60,Marketing,Laboratory Technician,10518.69,33,3,No
+16,EMP0017,53,Human Resources,Laboratory Technician,14651.39,17,3,No
+17,EMP0018,32,Sales,Research Scientist,7679.86,34,2,Yes
+18,EMP0019,31,Finance,Laboratory Technician,15042.53,33,3,Yes
+19,EMP0020,30,Human Resources,Research Scientist,8495.86,19,1,Yes
+20,EMP0021,35,Sales,Sales Executive,11960.46,8,4,Yes
+21,EMP0022,18,Marketing,Laboratory Technician,10449.15,28,3,Yes
+22,EMP0023,21,Human Resources,Manager,4053.57,4,4,No
+23,EMP0024,22,Marketing,Sales Executive,4731.09,36,3,Yes
+24,EMP0025,33,Sales,Healthcare Representative,15759.98,38,2,No
+25,EMP0026,46,Finance,Laboratory Technician,17483.0,27,3,Yes
+26,EMP0027,57,Sales,Research Scientist,13259.27,16,1,Yes
+27,EMP0028,33,Research & Development,Healthcare Representative,3351.17,0,4,No
+28,EMP0029,56,Finance,Laboratory Technician,2587.52,18,3,No
+29,EMP0030,22,Research & Development,Laboratory Technician,16180.9,40,2,No
+30,EMP0031,25,Marketing,Research Scientist,13657.43,17,2,Yes
+31,EMP0032,21,Research & Development,Laboratory Technician,12710.79,36,3,No
+32,EMP0033,25,Finance,Laboratory Technician,14595.21,17,4,No
+33,EMP0034,23,Marketing,Sales Executive,18009.61,20,3,Yes
+34,EMP0035,23,Research & Development,Healthcare Representative,12568.21,1,3,Yes
+35,EMP0036,29,Finance,Healthcare Representative,13727.17,17,2,No
+36,EMP0037,58,Finance,Sales Executive,10460.19,26,3,No
+37,EMP0038,60,Sales,Research Scientist,7936.47,31,3,No
+38,EMP0039,53,Sales,Manager,3585.08,16,3,Yes
+39,EMP0040,43,Marketing,Sales Executive,13837.89,34,4,No
